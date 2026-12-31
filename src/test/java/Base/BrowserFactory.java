@@ -15,7 +15,6 @@ import org.apache.logging.log4j.Logger;
 
 public class BrowserFactory {
     private static Logger log = LogManager.getLogger(BrowserFactory.class);
-
     public static WebDriver openBrowser(String browser) {
         WebDriver driver;
 

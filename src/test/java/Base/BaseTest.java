@@ -12,14 +12,12 @@ import java.lang.reflect.Method;
 
 public class BaseTest {
     protected WebDriver driver;
-    protected Logger log;
-    String browser;
+    protected Logger log;   
     
     @Parameters({ "browser" })
     @BeforeMethod(alwaysRun = true)
     public void setUp(Method method, @Optional("chrome") String browser) {
-        this.browser = browser;
-       
+             
         String className = method.getDeclaringClass().getSimpleName();
         log = LogManager.getLogger(method.getDeclaringClass());
         log.info("Running " + className + "." + method.getName() + " in " + browser);
